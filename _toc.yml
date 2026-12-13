@@ -17,6 +17,10 @@ chapters:
       - file: RATUNIL Blog-words.ipynb
       #- file: Deep Learning Blog Post 2.ipynb
 
+  - title: Deep Learning Case Study
+    sections:
+      - file: final code - income base fertility forecast.ipynb
+      - file: final case study- income base fertility forecast.ipynb
 
   - title: Personal Projects
     sections:
