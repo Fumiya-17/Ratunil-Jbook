@@ -34,7 +34,7 @@ jobs:
         uses: actions/configure-pages@v6
       - uses: actions/setup-node@v7
         with:
-          node-version: '24' # or your project's required Node.js version
+          node-version: '24'
       - name: Install Jupyter Book (via myst)
         run: npm install -g jupyter-book
       - name: Build HTML Assets
